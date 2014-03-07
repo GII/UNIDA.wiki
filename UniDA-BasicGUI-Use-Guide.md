@@ -1,14 +1,11 @@
-# UniDA BasicGUI Use Guide
-
-
-## About
+# About
 
 The purpose of this document is to provide a simple guide for the UniDA BasicGUI application. This Java Swing based GUI acts both as a simple generic GUI that can interact with any available UniDA device and as a demo that shows how to use the UniDA API.
 
 This guide covers mainly the first aspect so it explains every feature that UniDA BasicGUI provides. It also serves as a good entry point to learn the ideas of the UniDA protocol, which is fully available from this app.
 
 
-## Main Window and Gateways
+# Main Window and Gateways
 
 The main window shows two areas that contain both data and actions. First block shows the detected UniDA gateways and second block contains info and actions for the devices that the selected gateway contains.
 
@@ -29,21 +26,21 @@ The second block of main window contains the data and actions for the UniDA devi
 A more user friendly focused UniDA based application would not show the gateways however, nor the gateway IOs. It should be device-centered. This is because the intent is that UniDA clients interact with UniDA devices, so UniDA gateways are just mediators that handle UniDA devices (and something UniDA clients don t need to worry about).
 
 
-## Manage autonomous behavior rules contained in a gateway
+# Manage autonomous behavior rules contained in a gateway
 
 TBD
 
 
-## Send commands to a device
+# Send commands to a device
 
 hmmm
 
 
-## Read current values for device states
+# Read current values for device states
 
 
-## Write a value for a device state
+# Write a value for a device state
 
 
-## Subscribe to a device state
+# Subscribe to a device state
 
