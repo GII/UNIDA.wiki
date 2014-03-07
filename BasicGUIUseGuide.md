@@ -8,4 +8,4 @@ This guide covers mainly the first aspect so it explains every feature that UniD
 
 ## Main Window and Gateways
 
-![found gateways](https://raw.github.com/GII/UNIDA/wiki/basicgui_images/found_gateways.png)
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/found_gateways.png)
