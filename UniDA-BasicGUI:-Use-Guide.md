@@ -33,8 +33,11 @@ TBD
 
 ### Send commands to a device
 
-hmmm
+For a selected UniDA device, this app allows the user to input the data for a command message that can be sent to that device.
 
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_command_1.png)
+
+An UniDA command message needs at least the functionality ID and command ID that identifies the command to be executed on the selected device. Both values are classes of a version of the [DogOnt ontology](http://elite.polito.it/dogont) that is used by the UniDA. The currently used descriptors for this ontology are these: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/unidado.owl).
 
 ### Read current values for device states
 
@@ -43,4 +46,3 @@ hmmm
 
 
 ### Subscribe to a device state
-
