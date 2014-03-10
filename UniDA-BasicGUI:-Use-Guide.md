@@ -86,4 +86,10 @@ After the "Send Request" button is clicked, an UniDA write state message is sent
 
 ### Subscribe to a device state
 
+For a selected device, the BasicGUI app allows the user to create a subscription to any state announced by the device. All that is needed is the ID for that state.
 
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_subscribeToState_1.png)
+
+When the "Subscribe" button is clicked, an UniDA notification subscription message is sent. When that is done, any time the subscribed state is changed, and UniDA notification message reaches the BasicGUI app to inform of its new value, and the subscription dialog shows that new value to the user.
+
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_subscribeToState_2.png)
