@@ -62,7 +62,13 @@ Each device can inform of the current values for the states that describe it. To
 
 ### Read current value of a single device state
 
+UniDA provides another mechanism to consult the current state values of an UniDA device. Instead of asking for all the device states, a Unida state request message queries for just one state.
 
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_readState_1.png)
+
+For a selected UniDA device, a dialog can be opened by clicking the "Read One State" button. This dialog asks for the URI that identifies the state to be queried. An UniDA state request message is sent by clicking on "Send Request", and the returned information with the current value for that state is shown when the UniDA state reply message is received.
+
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_readState_2.png)
 
 
 ### Write a value for a device state
