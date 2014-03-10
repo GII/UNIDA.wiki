@@ -1,9 +1,15 @@
 1. [About](#about)
 1. [Main Window and Gateways](#main-window-and-gateways)
-1. [Manage autonomous behavior rules](#ManageAB)
+1. [Manage autonomous behavior rules](#manage-autonomous-behavior-rules)
+1. [Send commands to a device](#send-commands-to-a-device)
+1. [Send On/Off commands to a device](#send-on/off-commands-to-a-device)
+1. [Read current values of all device states](#read-current-values-of-all-device-states)
+1. [Read current value of a single device state](#read-current-value-of-a-single-device-state)
+1. [Write a value for a device state](#write-a-value-for-a-device-state)
+1. [Subscribe to a device state](#subscribe-to-a-device-state)
 
 
-###About
+### About
 
 The purpose of this document is to provide a simple guide for the UniDA BasicGUI application. This Java Swing based GUI acts both as a simple generic GUI that can interact with any available UniDA device and as a demo that shows how to use the UniDA API.
 
@@ -31,7 +37,7 @@ The second block of main window contains the data and actions for the UniDA devi
 A more user friendly focused UniDA based application would not show the gateways however, nor the gateway IOs. It should be device-centered. This is because the intent is that UniDA clients interact with UniDA devices, so UniDA gateways are just mediators that handle UniDA devices (and something UniDA clients don t need to worry about).
 
 
-### <a name="ManageAB"> Manage autonomous behavior rules </a>
+### Manage autonomous behavior rules
 
 TBD
 
