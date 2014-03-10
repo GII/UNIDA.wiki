@@ -73,5 +73,17 @@ For a selected UniDA device, a dialog can be opened by clicking the "Read One St
 
 ### Write a value for a device state
 
+In some cases, an UniDA device allows a state to be changed using just an UniDA write state message.
+
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_writeState_1.png)
+
+The user must input the ID for the state whose value is to be written, along with the new value (which can be a literal or an URI for an OWL axiom).
+
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_writeState_2.png)
+
+After the "Send Request" button is clicked, an UniDA write state message is sent. The GUI shows whether its ACK is received or not.
+
 
 ### Subscribe to a device state
+
+
