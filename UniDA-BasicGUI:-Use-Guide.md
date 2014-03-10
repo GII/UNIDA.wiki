@@ -26,7 +26,7 @@ The second block of main window contains the data and actions for the UniDA devi
 A more user friendly focused UniDA based application would not show the gateways however, nor the gateway IOs. It should be device-centered. This is because the intent is that UniDA clients interact with UniDA devices, so UniDA gateways are just mediators that handle UniDA devices (and something UniDA clients don t need to worry about).
 
 
-### Manage autonomous behavior rules contained in a gateway
+### Manage autonomous behavior rules
 
 TBD
 
