@@ -1,6 +1,41 @@
 [About](#About)
 [Main Window and Gateways](#Main)
 
+<p><b>Index</b> may refer to:</p>
+<p></p>
+<div id="toc" class="toc">
+<div id="toctitle">
+<h2>Contents</h2>
+</div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Business"><span class="tocnumber">1</span> <span class="toctext">Business</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Publishing"><span class="tocnumber">2</span> <span class="toctext">Publishing</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Sciences"><span class="tocnumber">3</span> <span class="toctext">Sciences</span></a>
+<ul>
+<li class="toclevel-2 tocsection-4"><a href="#Biological_sciences"><span class="tocnumber">3.1</span> <span class="toctext">Biological sciences</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Computer_science"><span class="tocnumber">3.2</span> <span class="toctext">Computer science</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Economics"><span class="tocnumber">3.3</span> <span class="toctext">Economics</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Geography"><span class="tocnumber">3.4</span> <span class="toctext">Geography</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Library_and_information_science"><span class="tocnumber">3.5</span> <span class="toctext">Library and information science</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Linguistics"><span class="tocnumber">3.6</span> <span class="toctext">Linguistics</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Mathematics"><span class="tocnumber">3.7</span> <span class="toctext">Mathematics</span></a>
+<ul>
+<li class="toclevel-3 tocsection-11"><a href="#Algebra"><span class="tocnumber">3.7.1</span> <span class="toctext">Algebra</span></a></li>
+<li class="toclevel-3 tocsection-12"><a href="#Analysis"><span class="tocnumber">3.7.2</span> <span class="toctext">Analysis</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-13"><a href="#Technologies"><span class="tocnumber">4</span> <span class="toctext">Technologies</span></a>
+<ul>
+<li class="toclevel-2 tocsection-14"><a href="#Mechanics"><span class="tocnumber">4.1</span> <span class="toctext">Mechanics</span></a></li>
+<li class="toclevel-2 tocsection-15"><a href="#Optics"><span class="tocnumber">4.2</span> <span class="toctext">Optics</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-16"><a href="#Other_usages"><span class="tocnumber">5</span> <span class="toctext">Other usages</span></a></li>
+</ul>
+</div>
+
 ### <a name="About">About</a>
 
 The purpose of this document is to provide a simple guide for the UniDA BasicGUI application. This Java Swing based GUI acts both as a simple generic GUI that can interact with any available UniDA device and as a demo that shows how to use the UniDA API.
