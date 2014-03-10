@@ -1,4 +1,5 @@
-**Contents:**
+
+Contents:
 1. [About](#About)
 1. [Main Window and Gateways](#Main)
 
