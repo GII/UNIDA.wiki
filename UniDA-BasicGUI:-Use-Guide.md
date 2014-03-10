@@ -4,8 +4,7 @@ The purpose of this document is to provide a simple guide for the UniDA BasicGUI
 
 This guide covers mainly the first aspect so it explains every feature that UniDA BasicGUI provides. It also serves as a good entry point to learn the ideas of the UniDA protocol, which is fully available from this app.
 
-***
-### Contents:
+Contents:
 
 1. [Main Window and Gateways](#main-window-and-gateways)
 1. [Manage autonomous behavior rules](#manage-autonomous-behavior-rules)
