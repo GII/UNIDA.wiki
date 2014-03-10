@@ -1,5 +1,5 @@
 1. [About](#about)
-1. [Main Window and Gateways](#Main)
+1. [Main Window and Gateways](#main window and gateways)
 1. [Manage autonomous behavior rules](#ManageAB)
 
 
