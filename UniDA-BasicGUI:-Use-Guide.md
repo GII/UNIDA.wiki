@@ -1,8 +1,6 @@
 ##Contents:
-<ul>
-<li> [About](#About) </li>
-<li> [Main Window and Gateways](#Main) </li>
-</ul>
+1. [About](#About)
+1. [Main Window and Gateways](#Main)
 
 
 ### <a name="About">About</a>
