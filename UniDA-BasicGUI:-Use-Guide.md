@@ -1,14 +1,14 @@
 [About](#About)
 [Main Window and Gateways](#Main Window and Gateways)
 
-### About
+### <a name="About">About</a>
 
 The purpose of this document is to provide a simple guide for the UniDA BasicGUI application. This Java Swing based GUI acts both as a simple generic GUI that can interact with any available UniDA device and as a demo that shows how to use the UniDA API.
 
 This guide covers mainly the first aspect so it explains every feature that UniDA BasicGUI provides. It also serves as a good entry point to learn the ideas of the UniDA protocol, which is fully available from this app.
 
 
-### Main Window and Gateways
+### <a name="Main">Main Window and Gateways</a>
 
 The main window shows two areas that contain both data and actions. First block shows the detected UniDA gateways and second block contains info and actions for the devices that the selected gateway contains.
 
