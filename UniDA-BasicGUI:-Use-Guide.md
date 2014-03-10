@@ -6,7 +6,7 @@ This guide covers mainly the first aspect so it explains every feature that UniD
 
 Contents:
 
-[1.](#main-window-and-gateways) Main Window and Gateways
+1. [Main Window and Gateways](#main-window-and-gateways) 
 1. [Manage autonomous behavior rules](#manage-autonomous-behavior-rules)
 1. Operations on a selected UniDA device: 
      1. [Send commands to a device](#send-commands-to-a-device)
