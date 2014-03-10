@@ -1,5 +1,5 @@
 [About](#About)
-[Main Window and Gateways](#Main Window and Gateways)
+[Main Window and Gateways](#Main)
 
 ### <a name="About">About</a>
 
