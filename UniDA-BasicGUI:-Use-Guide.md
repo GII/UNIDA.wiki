@@ -37,9 +37,16 @@ For a selected UniDA device, this app allows the user to input the data for a co
 
 ![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_command_1.png)
 
-An UniDA command message needs at least the functionality ID and command ID that identifies the command to be executed on the selected device. Both values are classes of a version of the [DogOnt ontology](http://elite.polito.it/dogont) that is used by the UniDA. The currently used descriptors for this ontology are these: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/unidado.owl).
+An UniDA command message needs at least the functionality ID and command ID that identify the command to be executed on the selected device. The values for both IDs must be OWL axioms taken from a version of the [DogOnt ontology](http://elite.polito.it/dogont) that is used by the UniDA. The currently used descriptors for this ontology are these: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/unidado.owl).
+
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_command_2.png)
+
+The "Send Command" buttons sends away the UniDA message, and the GUI shows whether its ACK response message is received. 
+
+For some commands, one or more values are expected. These values can be OWL axioms or literals. If several values are accepted by the command being prepared, ";" will be interpreted as separator.
 
 ### Read current values for device states
+
 
 
 ### Write a value for a device state
