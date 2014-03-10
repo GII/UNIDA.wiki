@@ -46,16 +46,23 @@ The "Send Command" buttons sends away the UniDA message, and the GUI shows wheth
 For some commands, one or more values are expected. These values can be OWL axioms or literals. If several values are accepted by the command being prepared, ";" will be interpreted as separator.
 
 
-### Send On/Off command to a device
+### Send On/Off commands to a device
 
 There is a kind of command that many devices support: the commands that turn it on and off (these commands are OnCommand and OffCommand, from OnOffFunctionality). A specific dialog is provided to send both to a selected device. 
 
 ![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_OnOffCommand.png)
 
+
 ### Read current values of all device states
+
+Each device can inform of the current values for the states that describe it. To access that information, the BasicGUI app provide the "Read All States" button that sends an UniDA states request message and opens a dialog which shows the data that came with the UniDA states reply message.
+
+![found gateways](https://raw.github.com/wiki/GII/UNIDA/basicgui_images/device_selected_readStates.png)
 
 
 ### Read current value of a single device state
+
+
 
 
 ### Write a value for a device state
