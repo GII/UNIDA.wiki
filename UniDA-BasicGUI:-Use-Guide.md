@@ -8,7 +8,7 @@ Contents:
 
 1. [Main Window and Gateways](#main-window-and-gateways)
 1. [Manage autonomous behavior rules](#manage-autonomous-behavior-rules)
-1. [Send commands to a device](#send-commands-to-a-device)
+1. Operations on selected UniDA device: 1. [Send commands to a device](#send-commands-to-a-device)
 1. [Send On/Off commands to a device](#send-onoff-commands-to-a-device)
 1. [Read current values of all device states](#read-current-values-of-all-device-states)
 1. [Read current value of a single device state](#read-current-value-of-a-single-device-state)
