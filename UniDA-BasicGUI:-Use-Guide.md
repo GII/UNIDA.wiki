@@ -16,8 +16,6 @@ Contents:
      1. [Write a value for a device state](#write-a-value-for-a-device-state)
      1. [Subscribe to a device state](#subscribe-to-a-device-state)
 
-***
-
 
 ### Main Window and Gateways
 
