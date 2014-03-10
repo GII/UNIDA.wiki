@@ -10,7 +10,7 @@ The purpose of this document is to provide a simple guide for the UniDA BasicGUI
 This guide covers mainly the first aspect so it explains every feature that UniDA BasicGUI provides. It also serves as a good entry point to learn the ideas of the UniDA protocol, which is fully available from this app.
 
 
-### <a name="Main">Main Window and Gateways</a>
+### Main Window and Gateways
 
 The main window shows two areas that contain both data and actions. First block shows the detected UniDA gateways and second block contains info and actions for the devices that the selected gateway contains.
 
