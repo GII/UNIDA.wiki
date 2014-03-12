@@ -1,3 +1,5 @@
+[UNIDALibraryBasicGUI]: [UNIDALibraryBasicGUI](https://github.com/GII/UNIDA/blob/master/devel/src_basicgui/com/unida/tools/librarybasicgui/UNIDALibraryBasicGUI.java)
+
 ### About
 
 This document explains the implementation of UniDA BasicGUI application, showing how to use the UniDA library API that _allows the development of applications that handle hardware devices with independence of the technologies used in each device and their particular characteristics_.
@@ -9,7 +11,7 @@ BasicGUI is a simple Java application based on Swing that uses the UniDA library
 
 The unida_java_basicgui project contains the full implementation of BasicGUI. Because of the simplicity of this implementation, the controllers for this application are coded in the classes that act as main frame and dialog windows. 
 
-The UNIDALibraryBasicGUI class is a JFrame that acts as main window and entry point. For each kind of UniDA "request" message that can be edited and sent there is a JDialog class:
+The [UNIDALibraryBasicGUI] class is a JFrame that acts as main window and entry point. For each kind of UniDA "request" message that can be edited and sent there is a JDialog class:
 * CommandsDialog
 * OnOffCommandsDialog
 * DeviceStatesDialog
