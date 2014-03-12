@@ -41,7 +41,7 @@ When the InMemoryUniDAInstantiationFacade instance is initialized, any gateway a
 
 InMemoryUniDAInstantiationFacade provides an implementation for the interface IUniDAManagementFacade, which grant access to that database. To retrieve the detected UniDA gateways:
 
-:::java
+```java
 Collection<Gateway> gateways = 
      instantiationFacade.getDeviceManageFacade().findAllDeviceGateways(0, Integer.MAX_VALUE);
 
