@@ -2,9 +2,25 @@
 
 This document explains the implementation of UniDA BasicGUI application, showing how to use the UniDA library API that _allows the development of applications that handle hardware devices with independence of the technologies used in each device and their particular characteristics_.
 
-[![uml BasicGUI](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)
-
 
 ### BasicGUI estructure
 
-BasicGUI is a simple Java application based on Swing that uses the UniDA library. Its use is documented in its [Use Guide](https://github.com/GII/UNIDA/wiki/UniDA-BasicGUI:-Use-Guide), suffice it to say here that
+BasicGUI is a simple Java application based on Swing that uses the UniDA library. Its use is documented in its [Use Guide](https://github.com/GII/UNIDA/wiki/UniDA-BasicGUI:-Use-Guide), suffice it to say here that the GUI shows information about the detected UniDA gateways and its devices, and allows to compose and send UniDA messages to them.
+
+The unida_java_basicgui project contains the full implementation of BasicGUI. Because of the simplicity of this implementation, the controllers for this application are coded in the classes that act as main frame and dialog windows. 
+
+The UNIDALibraryBasicGUI class is a JFrame that acts as main window and entry point. For each kind of UniDA "request" message that can be edited and sent there is a JDialog class:
+* CommandsDialog
+* OnOffCommandsDialog
+* DeviceStatesDialog
+* DeviceStateDialog
+* DeviceWriteStateDialog
+* DeviceStateSubscriptionDialog
+* AutonomousBehaviourDialog
+
+Every one of these dialogs are launched from UNIDALibraryBasicGUI to act on a selected UniDA device, with the exception of AutonomousBehaviourDialog that manages the rules contained in an UniDA gateway.
+
+
+### BasicGUI design
+
+[![uml BasicGUI](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)
