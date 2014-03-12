@@ -37,6 +37,11 @@ As the diagram shows, there is a single entry point to access the information ab
 
 ### Accessing UniDA devices
 
+When the InMemoryUniDAInstantiationFacade instance is initialized, any gateway announce message received is processed to build and update the in-memory database with all the information about the gateway and the UniDA devices it handles.
+
+InMemoryUniDAInstantiationFacade provides an implementation for the interface IUniDAManagementFacade, which grant access to that database. To retrieve the detected UniDA gateways:
+
+`Collection<Gateway> gateways = instantiationFacade.getDeviceManageFacade().findAllDeviceGateways(0, Integer.MAX_VALUE);`
+
 
 ### Sending UniDA messages
-
