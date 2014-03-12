@@ -88,6 +88,44 @@ instantiationFacade.getDeviceOperationFacade().asyncSendCommand(
    new CommandsDialog.OpCback());
 ```
 
+In order to handle messages received as response, a callback is needed. In this case, a proper implementation of IDeviceOperationCallback.
+
+```java
+private class OpCback implements IDeviceOperationCallback 
+{
+ @Override
+ public void notifyQueryDeviceStateResult(OperationTicket ticket, IDevice dev, DeviceState state) 
+ {
+   throw new UnsupportedOperationException("Not supported yet.");
+  }
+ @Override
+ public void notifyQueryDeviceStatesResult(OperationTicket ticket, IDevice dev, Collection<DeviceState> states) 
+ {
+   throw new UnsupportedOperationException("Not supported yet.");
+ }
+ @Override
+ public void notifyWriteDeviceStateResult(OperationTicket ticket, IDevice dev)
+ {
+   throw new UnsupportedOperationException("Not supported yet.");
+ }
+ @Override
+ public void notifySendCommandQueryStateResult(OperationTicket ticket, IDevice dev, ControlFunctionalityMetadata fund, ControlCommandMetadata cmd, Collection<String> params, Collection<DeviceState> states) 
+ {
+   throw new UnsupportedOperationException("Not supported yet.");
+ }
+ @Override
+ public void notifyCommandExecution(OperationTicket ticket, IDevice dev, ControlFunctionalityMetadata func, ControlCommandMetadata cmd) 
+ {
+   jTextInfoExecution.setText("¡yuju!");
+ }
+ @Override
+ public void notifyOperationFailure(OperationTicket ticket, IDevice dev, OperationFailures failure, String failureDescription) 
+ {
+   jTextInfoExecution.setText("¡qué mal!");
+ }
+}
+```
+
 The descriptors that form the ontology that is currently used are these: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/unidado.owl).
 
 
