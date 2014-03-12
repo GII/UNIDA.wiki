@@ -80,3 +80,5 @@ instantiationFacade.getDeviceOperationFacade().asyncSendCommand(
    DomoParsing.valuesInStringToArray(values),
    new CommandsDialog.OpCback());
 ```
+
+The descriptors that form the ontology that is currently used are these: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/unidado.owl).
