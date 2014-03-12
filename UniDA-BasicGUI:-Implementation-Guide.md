@@ -42,7 +42,7 @@ When the InMemoryUniDAInstantiationFacade instance is initialized, any gateway a
 InMemoryUniDAInstantiationFacade provides an implementation for the interface IUniDAManagementFacade, which grant access to that database. To retrieve the detected UniDA gateways:
 
 `Collection<Gateway> gateways = 
-instantiationFacade.getDeviceManageFacade().findAllDeviceGateways(0, Integer.MAX_VALUE);`
+     instantiationFacade.getDeviceManageFacade().findAllDeviceGateways(0, Integer.MAX_VALUE);`
 
 Each Gateway object contains the information of all the UniDA devices the gateway handles.
 
@@ -59,7 +59,7 @@ To send one of those messages, the only needed objects are:
 As an example, this snippet shows an UniDA command message being built and sent:
 
 `IDevice device = instantiationFacade.getDeviceManageFacade().findById(deviceId);
-            ControlCommandMetadata commandMetadata = 
+     ControlCommandMetadata commandMetadata = 
                     new ControlCommandMetadata(DomoParsing.instance().getDefaultOntologyNamespace() + commandId, 0);
             ControlFunctionalityMetadata functionalityMetadata =
                     new ControlFunctionalityMetadata(DomoParsing.instance().getDefaultOntologyNamespace() + funcId, new ControlCommandMetadata[0]);
