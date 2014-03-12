@@ -13,7 +13,7 @@ BasicGUI is a simple Java application based on Swing that uses the UniDA library
 The unida_java_basicgui project contains the full implementation of BasicGUI. Because of the simplicity of this implementation, the controllers for this application are coded in the classes that act as main frame and dialog windows. 
 
 The [UNIDALibraryBasicGUI][UNIDALibraryBasicGUI] class is a JFrame that acts as main window and entry point. For each kind of UniDA "request" message that can be edited and sent there is a JDialog class:
-* [CommandsDialog]:[CommandsDialog]
+* [CommandsDialog][CommandsDialog]
 * OnOffCommandsDialog
 * DeviceStatesDialog
 * DeviceStateDialog
@@ -26,7 +26,7 @@ Every one of these dialogs are launched from [UNIDALibraryBasicGUI][UNIDALibrary
 
 ### BasicGUI design
 
-The following class diagram shows the most importante relations and responsibilities that form BasicGUI. For the sake of clarity, only one kind of dialog is showed ([CommandsDialog]:[CommandsDialog]).
+The following class diagram shows the most importante relations and responsibilities that form BasicGUI. For the sake of clarity, only one kind of dialog is showed ([CommandsDialog][CommandsDialog]).
 
 Different colors are used, to distinguish between: 
 * UniDA API usages (in green).
