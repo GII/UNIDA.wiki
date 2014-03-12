@@ -25,4 +25,18 @@ Every one of these dialogs are launched from UNIDALibraryBasicGUI to act on a se
 
 The following class diagram shows the most importante relations and responsibilities that form BasicGUI. For the sake of clarity, only one kind of dialog is showed (CommandDialog).
 
+Different colors are used, to distinguish between: 
+* UniDA API usages (in green)
+* Java Swing and AWT dependencies (in grey)
+* BasicGUI own classes (in orange)
+
 [![uml BasicGUI](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)
+
+As the diagram shows, there is a single entry point to access the information about the detected UniDA devices (and gateways) as well as the methods to handle UniDA messages: InMemoryUniDAInstantiationFacade.
+
+
+### Accessing UniDA devices
+
+
+### Sending UniDA messages
+
