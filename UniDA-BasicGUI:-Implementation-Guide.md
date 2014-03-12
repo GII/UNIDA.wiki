@@ -44,5 +44,7 @@ InMemoryUniDAInstantiationFacade provides an implementation for the interface IU
 `Collection<Gateway> gateways = 
 instantiationFacade.getDeviceManageFacade().findAllDeviceGateways(0, Integer.MAX_VALUE);`
 
+Each Gateway object contains the information of all the UniDA devices the gateway handles.
+
 
 ### Sending UniDA messages
