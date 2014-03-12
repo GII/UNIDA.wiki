@@ -26,9 +26,9 @@ Every one of these dialogs are launched from UNIDALibraryBasicGUI to act on a se
 The following class diagram shows the most importante relations and responsibilities that form BasicGUI. For the sake of clarity, only one kind of dialog is showed (CommandDialog).
 
 Different colors are used, to distinguish between: 
-* UniDA API usages (in green)
-* Java Swing and AWT dependencies (in grey)
-* BasicGUI own classes (in orange)
+* UniDA API usages (in green).
+* Java Swing and AWT dependencies (in grey).
+* BasicGUI own classes (in orange).
 
 [![uml BasicGUI](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)
 
@@ -48,3 +48,24 @@ Each Gateway object contains the information of all the UniDA devices the gatewa
 
 
 ### Sending UniDA messages
+
+A different facade is provided by InMemoryUniDAInstantiationFacade in order to allow the user to send UniDA "request" messages: an implementation of IDeviceOperationFacade.
+
+To send one of those messages, the only needed objects are:
+* An IDevice (obtained using the IUniDAManagementFacade previously shown) that represents the UniDA device which is the destination of the message
+* The metadata (based on the UniDA DOGONT ontology) that identifies the action of the message (for example, sending one command that belongs to a control functionality).
+* Aditional parameters that depend on the nature of the message (for example, values for the parameters in an UniDA command message).
+
+As an example, this snippet shows an UniDA command message being built and sent:
+
+`IDevice device = instantiationFacade.getDeviceManageFacade().findById(deviceId);
+            ControlCommandMetadata commandMetadata = 
+                    new ControlCommandMetadata(DomoParsing.instance().getDefaultOntologyNamespace() + commandId, 0);
+            ControlFunctionalityMetadata functionalityMetadata =
+                    new ControlFunctionalityMetadata(DomoParsing.instance().getDefaultOntologyNamespace() + funcId, new ControlCommandMetadata[0]);
+            instantiationFacade.getDeviceOperationFacade().asyncSendCommand(
+                    device,
+                    functionalityMetadata,
+                    commandMetadata, 
+                    DomoParsing.valuesInStringToArray(values), 
+                    new CommandsDialog.OpCback());`
