@@ -23,4 +23,6 @@ Every one of these dialogs are launched from UNIDALibraryBasicGUI to act on a se
 
 ### BasicGUI design
 
+The following class diagram shows the most importante relations and responsibilities that form BasicGUI. For the sake of clarity, only one kind of dialog is showed (CommandDialog).
+
 [![uml BasicGUI](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)
