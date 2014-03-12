@@ -1,4 +1,5 @@
 [UNIDALibraryBasicGUI]: https://github.com/GII/UNIDA/blob/master/devel/src_basicgui/com/unida/tools/librarybasicgui/UNIDALibraryBasicGUI.java
+[CommandsDialog]: https://github.com/GII/UNIDA/blob/master/devel/src_basicgui/com/unida/tools/librarybasicgui/dialog/CommandsDialog.java
 
 ### About
 
@@ -12,7 +13,7 @@ BasicGUI is a simple Java application based on Swing that uses the UniDA library
 The unida_java_basicgui project contains the full implementation of BasicGUI. Because of the simplicity of this implementation, the controllers for this application are coded in the classes that act as main frame and dialog windows. 
 
 The [UNIDALibraryBasicGUI][UNIDALibraryBasicGUI] class is a JFrame that acts as main window and entry point. For each kind of UniDA "request" message that can be edited and sent there is a JDialog class:
-* CommandsDialog
+* [CommandsDialog]:[CommandsDialog]
 * OnOffCommandsDialog
 * DeviceStatesDialog
 * DeviceStateDialog
@@ -20,12 +21,12 @@ The [UNIDALibraryBasicGUI][UNIDALibraryBasicGUI] class is a JFrame that acts as 
 * DeviceStateSubscriptionDialog
 * AutonomousBehaviourDialog
 
-Every one of these dialogs are launched from UNIDALibraryBasicGUI to act on a selected UniDA device, with the exception of AutonomousBehaviourDialog that manages the rules contained in an UniDA gateway.
+Every one of these dialogs are launched from [UNIDALibraryBasicGUI][UNIDALibraryBasicGUI] to act on a selected UniDA device, with the exception of AutonomousBehaviourDialog that manages the rules contained in an UniDA gateway.
 
 
 ### BasicGUI design
 
-The following class diagram shows the most importante relations and responsibilities that form BasicGUI. For the sake of clarity, only one kind of dialog is showed (CommandDialog).
+The following class diagram shows the most importante relations and responsibilities that form BasicGUI. For the sake of clarity, only one kind of dialog is showed ([CommandsDialog]:[CommandsDialog]).
 
 Different colors are used, to distinguish between: 
 * UniDA API usages (in green).
