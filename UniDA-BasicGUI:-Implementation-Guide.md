@@ -126,7 +126,7 @@ private class OpCback implements IDeviceOperationCallback
 }
 ```
 
-The descriptors that form the ontology that is currently used are these: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/unidado.owl).
+The identifiers for the metadata used to build the messages must come from this ontology: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/unidado.owl).
 
 
 ### Managing autonomous behaviour rules
