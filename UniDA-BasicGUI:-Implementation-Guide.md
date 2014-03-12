@@ -1,5 +1,6 @@
 [UNIDALibraryBasicGUI]: https://github.com/GII/UNIDA/blob/master/devel/src_basicgui/com/unida/tools/librarybasicgui/UNIDALibraryBasicGUI.java
 [CommandsDialog]: https://github.com/GII/UNIDA/blob/master/devel/src_basicgui/com/unida/tools/librarybasicgui/dialog/CommandsDialog.java
+[InMemoryUniDAInstantiationFacade]: https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/manage/im/InMemoryUniDAInstantiationFacade.java
 
 ### About
 
@@ -35,14 +36,14 @@ Different colors are used, to distinguish between:
 
 [![uml BasicGUI](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)](https://raw.github.com/wiki/GII/UNIDA/design_images/umlBasicGUI.png)
 
-As the diagram shows, there is a single entry point to access the information about the detected UniDA devices (and gateways) as well as the methods to handle UniDA messages: InMemoryUniDAInstantiationFacade.
+As the diagram shows, there is a single entry point to access the information about the detected UniDA devices (and gateways) as well as the methods to handle UniDA messages: [InMemoryUniDAInstantiationFacade][InMemoryUniDAInstantiationFacade].
 
 
 ### Accessing UniDA devices
 
-When the InMemoryUniDAInstantiationFacade instance is initialized, any gateway announce message received is processed to build and update the in-memory database with all the information about the gateway and the UniDA devices it handles.
+When the [InMemoryUniDAInstantiationFacade][InMemoryUniDAInstantiationFacade] instance is initialized, any gateway announce message received is processed to build and update the in-memory database with all the information about the gateway and the UniDA devices it handles.
 
-InMemoryUniDAInstantiationFacade provides an implementation for the interface IUniDAManagementFacade, which grant access to that database. To retrieve the detected UniDA gateways:
+[InMemoryUniDAInstantiationFacade][InMemoryUniDAInstantiationFacade] provides an implementation for the interface IUniDAManagementFacade, which grant access to that database. To retrieve the detected UniDA gateways:
 
 ```java
 Collection<Gateway> gateways = 
@@ -56,7 +57,7 @@ Each Gateway object contains the information of all the UniDA devices the gatewa
 
 ### Sending UniDA messages
 
-A different facade is provided by InMemoryUniDAInstantiationFacade in order to allow the user to send UniDA "request" messages: an implementation of IDeviceOperationFacade.
+A different facade is provided by [InMemoryUniDAInstantiationFacade][InMemoryUniDAInstantiationFacade] in order to allow the user to send UniDA "request" messages: an implementation of IDeviceOperationFacade.
 
 To send one of those messages, the only needed objects are:
 * An IDevice (obtained using the IUniDAManagementFacade previously shown) that represents the UniDA device which is the destination of the message
