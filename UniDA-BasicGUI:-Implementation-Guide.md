@@ -43,7 +43,9 @@ InMemoryUniDAInstantiationFacade provides an implementation for the interface IU
 
 ```java
 Collection<Gateway> gateways = 
- instantiationFacade.getDeviceManageFacade().findAllDeviceGateways(0, Integer.MAX_VALUE);
+ instantiationFacade.getDeviceManageFacade().findAllDeviceGateways(
+   0, 
+   Integer.MAX_VALUE);
 ```
 
 Each Gateway object contains the information of all the UniDA devices the gateway handles.
@@ -64,7 +66,9 @@ As an example, this snippet shows an UniDA command message being built and sent:
 IDevice device = 
  instantiationFacade.getDeviceManageFacade().findById(deviceId);
 ControlCommandMetadata commandMetadata = 
- new ControlCommandMetadata(DomoParsing.instance().getDefaultOntologyNamespace() + commandId, 0);
+ new ControlCommandMetadata(
+   DomoParsing.instance().getDefaultOntologyNamespace() + commandId, 
+   0);
 ControlFunctionalityMetadata functionalityMetadata =
  new ControlFunctionalityMetadata(
    DomoParsing.instance().getDefaultOntologyNamespace() + funcId, 
