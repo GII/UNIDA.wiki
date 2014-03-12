@@ -58,9 +58,9 @@ Collection<Gateway> gateways =
 Each Gateway object contains the information of all the UniDA devices the gateway handles.
 
 
-### Sending UniDA messages
+### Sending UniDA messages to a device
 
-A different facade is provided by [InMemoryUniDAInstantiationFacade][InMemoryUniDAInstantiationFacade] in order to allow the user to send UniDA "request" messages: an implementation of [IDeviceOperationFacade][IDeviceOperationFacade].
+A different facade is provided by [InMemoryUniDAInstantiationFacade][InMemoryUniDAInstantiationFacade] in order to allow the user to send "request" messages to an UniDA device: an implementation of [IDeviceOperationFacade][IDeviceOperationFacade].
 
 To send one of those messages, the only needed objects are:
 * An [IDevice][IDevice] (obtained using the [IUniDAManagementFacade][IUniDAManagementFacade] previously shown) that represents the UniDA device which is the destination of the message
@@ -89,3 +89,8 @@ instantiationFacade.getDeviceOperationFacade().asyncSendCommand(
 ```
 
 The descriptors that form the ontology that is currently used are these: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/unidado.owl).
+
+
+### Managing autonomous behaviour rules
+
+TBD
