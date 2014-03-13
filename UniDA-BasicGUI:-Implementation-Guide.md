@@ -121,7 +121,7 @@ private class OpCback implements IDeviceOperationCallback
  @Override
  public void notifyOperationFailure(OperationTicket ticket, IDevice dev, OperationFailures failure, String failureDescription) 
  {
-   jTextInfoExecution.setText("!");
+   jTextInfoExecution.setText("oh no!");
  }
 }
 ```
