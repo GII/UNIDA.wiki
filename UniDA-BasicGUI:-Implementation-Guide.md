@@ -96,32 +96,32 @@ private class OpCback implements IDeviceOperationCallback
  @Override
  public void notifyQueryDeviceStateResult(OperationTicket ticket, IDevice dev, DeviceState state) 
  {
-   throw new UnsupportedOperationException("Not supported yet.");
+   throw new UnsupportedOperationException("Invalid response for an UniDA Command.");
   }
  @Override
  public void notifyQueryDeviceStatesResult(OperationTicket ticket, IDevice dev, Collection<DeviceState> states) 
  {
-   throw new UnsupportedOperationException("Not supported yet.");
+   throw new UnsupportedOperationException("Invalid response for an UniDA Command.");
  }
  @Override
  public void notifyWriteDeviceStateResult(OperationTicket ticket, IDevice dev)
  {
-   throw new UnsupportedOperationException("Not supported yet.");
+   throw new UnsupportedOperationException("Invalid response for an UniDA Command.");
  }
  @Override
  public void notifySendCommandQueryStateResult(OperationTicket ticket, IDevice dev, ControlFunctionalityMetadata fund, ControlCommandMetadata cmd, Collection<String> params, Collection<DeviceState> states) 
  {
-   throw new UnsupportedOperationException("Not supported yet.");
+   throw new UnsupportedOperationException("Invalid response for an UniDA Command.");
  }
  @Override
  public void notifyCommandExecution(OperationTicket ticket, IDevice dev, ControlFunctionalityMetadata func, ControlCommandMetadata cmd) 
  {
-   jTextInfoExecution.setText("¡yuju!");
+   jTextInfoExecution.setText("yippee!");
  }
  @Override
  public void notifyOperationFailure(OperationTicket ticket, IDevice dev, OperationFailures failure, String failureDescription) 
  {
-   jTextInfoExecution.setText("¡qué mal!");
+   jTextInfoExecution.setText("!");
  }
 }
 ```
