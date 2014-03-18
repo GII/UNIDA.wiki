@@ -103,19 +103,19 @@ These are the types of messages handle by the UniDA Protocol:
   <td align="left">Autonomous Behaviour: Add Rule</td><td align="right">0x017</td>
  </tr>
  <tr>
-  <td align="left">Autonomous Behaviour:</td><td align="right">0x018</td>
+  <td align="left">Autonomous Behaviour: Remove Rule</td><td align="right">0x018</td>
  </tr>
  <tr>
-  <td align="left">Autonomous Behaviour:</td><td align="right">0x019</td>
+  <td align="left">Autonomous Behaviour: Query, Request</td><td align="right">0x019</td>
  </tr>
  <tr>
-  <td align="left">Autonomous Behaviour:</td><td align="right">0x020</td>
+  <td align="left">Autonomous Behaviour: Query, Reply</td><td align="right">0x020</td>
  </tr>
  <tr>
-  <td align="left">Debug Init</td><td align="right"></td>
+  <td align="left">Debug Init</td><td align="right">0x101</td>
  </tr>
  <tr>
-  <td align="left">Debug Data</td><td align="right"></td>
+  <td align="left">Debug Data</td><td align="right">0x106</td>
  </tr>
 </table>
 
