@@ -58,13 +58,13 @@ These are the types of messages handle by the UniDA Protocol:
   <td align="left">Generic ACK</td><td align="right">0x001</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Discover Gateway Devices, Request</td><td align="right">0x002</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Discover Gateway Devices- Reply</td><td align="right">0x003</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Gateway Heartbeat</td><td align="right">0x005</td>
  </tr>
  <tr>
   <td align="left"></td><td align="right"></td>
