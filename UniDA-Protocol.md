@@ -11,6 +11,22 @@ Contents:
 
 ### Simple Message Protocol
 
+Simple Message Protocol messages have always a fixed size header (8 bytes) and optionally a payload of variable length whose content structure is different for each kind of message.
+
+Format:
+
+<table border="3" width="50%" align="center">
+ <tr>
+  <td width="10%">1 byte</td>
+  <td width="10%">1 byte</td>
+  <td width="10%">1 byte</td>
+  <td width="10%">1 byte</td>
+  <td width="15%">2 bytes</td>
+  <td width="10%">1 byte</td>
+  <td width="25%">variable</td>
+  <td width="10%">1 byte</td>
+ </tr>
+</table>
 
 
 ### Message types
