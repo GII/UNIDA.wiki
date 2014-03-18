@@ -5,8 +5,10 @@ Contents:
 1. [Simple Message Protocol](#simple-message-protocol)
 1. [Message types](#message-types)
 1. [Message relationships](#message-relationships)
-1. Format of UniDA Messages:
+1. [UniDA Gateway Messages:](#unida-gateway-messages)
     1. [Heartbeat](#unida-message-heartbeat)
+1. [UniDA Device Messages:](#unida-device-messages)
+    1. [Execute Command]
 
 
 ### Simple Message Protocol
@@ -123,5 +125,46 @@ These are the types of messages handle by the UniDA Protocol:
 ### Message relationships
 
 
+### UniDA Gateway Messages
 
-### UniDA message: Heartbeat
+
+#### UniDA message: Discover Gateway Devices, Request
+
+
+#### UniDA message: Discover Gateway Devices, Reply
+
+
+#### UniDA message: Gateway Heartbeat
+
+
+#### UniDA message: Gateway Status Report, Request
+
+
+#### UniDA message: Gateway Status Report, Reply
+
+
+### UniDA Device Messages
+
+
+#### UniDA device message: Query Device States, Request
+
+
+#### UniDA device message: Query Device States, Reply
+
+
+#### UniDA device message: Query Device State, Request
+
+
+#### UniDA device message: Query Device State, Reply
+
+
+#### UniDA device message: Write Device State
+
+
+#### UniDA device message: Subscription, Request
+
+
+#### UniDA device message: Subscription, Reply
+
+
+#### UniDA device message: Notification
