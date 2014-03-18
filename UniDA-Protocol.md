@@ -26,7 +26,16 @@ Format:
   <td align="center" colspan="2">variable</td>
   <td align="center">1 byte</td>
  </tr>
- 
+ <tr>
+  <td align="center">Init</td>
+  <td align="center">Message type</td>
+  <td align="center">Sequence number</td>
+  <td align="center">Error code</td>
+  <td align="center" colspan="2">Data size</td>
+  <td align="center">Header checksum</td>
+  <td align="center" colspan="2">PAYLOAD</td>
+  <td align="center">Payload checksum</td>
+ </tr>
 </table>
 
 
