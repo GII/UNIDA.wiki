@@ -33,7 +33,7 @@ Format:
   <td align="center">Error code</td>
   <td align="center" colspan="2">Data size</td>
   <td align="center">Header checksum</td>
-  <td align="center" colspan="2">PAYLOAD</td>
+  <td align="center" colspan="2">Payload</td>
   <td align="center">Payload checksum</td>
  </tr>
 </table>
