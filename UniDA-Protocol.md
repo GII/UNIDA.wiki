@@ -17,24 +17,24 @@ Format:
 
 <table border="3" width="90%" align="center">
  <tr>
-  <td width="11%" align="center">1 byte</td>
-  <td width="11%" align="center">1 byte</td>
-  <td width="11%" align="center">1 byte</td>
-  <td width="11%" align="center">1 byte</td>
-  <td width="15%" align="center">2 bytes</td>
-  <td width="11%" align="center">1 byte</td>
-  <td width="19%" align="center">variable size</td>
-  <td width="11%" align="center">1 byte</td>
+  <td align="center">1 byte</td>
+  <td align="center">1 byte</td>
+  <td align="center">1 byte</td>
+  <td align="center">1 byte</td>
+  <td align="center" colspan="2">2 bytes</td>
+  <td align="center">1 byte</td>
+  <td align="center" colspan="2">variable size</td>
+  <td align="center">1 byte</td>
  </tr>
  <tr>
-  <td width="11%" align="center">Init byte (0x45)</td>
-  <td width="11%" align="center">Message type</td>
-  <td width="11%" align="center">Sequence number</td>
-  <td width="11%" align="center">Error code</td>
-  <td width="15%" align="center">Data size</td>
-  <td width="11%" align="center">Header checksum</td>
-  <td width="19%" align="center">PAYLOAD</td>
-  <td width="11%" align="center">Payload checksum</td>
+  <td align="center">Init byte (0x45)</td>
+  <td align="center">Message type</td>
+  <td align="center">Sequence number</td>
+  <td align="center">Error code</td>
+  <td align="center" colspan="2">Data size</td>
+  <td align="center">Header checksum</td>
+  <td align="center" colspan="2">PAYLOAD</td>
+  <td align="center">Payload checksum</td>
  </tr>
 </table>
 
