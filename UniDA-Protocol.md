@@ -14,6 +14,7 @@ Contents:
     1. [Query Device States, Request](#unida-device-message-query-device-states-request)
     1. [Query Device States, Reply](#unida-device-message-query-device-states-reply)
 1. [UniDA Device Messages:](#unida-device-messages)
+    1. [ACK](#unida-device-message-ack)
     1. [Query Device State, Request](#unida-device-message-query-device-state-request)
     1. [Query Device State, Reply](#unida-device-message-query-device-state-reply)
     1. [Write Device State](#unida-device-message-write-device-state)
@@ -158,6 +159,9 @@ These are the types of messages handle by the UniDA Protocol:
 
 
 ### UniDA Device Messages
+
+
+#### UniDA device message: ACK
 
 
 #### UniDA device message: Query Device States, Request
