@@ -6,7 +6,11 @@ Contents:
 1. [Message types](#message-types)
 1. [Message relationships](#message-relationships)
 1. [UniDA Gateway Messages:](#unida-gateway-messages)
+    1. [Discover Gateway Devices, Request](#unida-message-discover-gateway-devices-request)
+    1. [Discover Gateway Devices, Reply](#unida-message-discover-gateway-devices-reply)
     1. [Heartbeat](#unida-message-heartbeat)
+    1. [Gateway Status Report, Request](#unida-message-gateway-status-report-request)
+    1. [Gateway Status Report, Reply](#unida-message-gateway-status-report-reply)
 1. [UniDA Device Messages:](#unida-device-messages)
     1. [Execute Command](#unida-device-message-execute-command)
 
