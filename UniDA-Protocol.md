@@ -17,14 +17,14 @@ Format:
 
 <table border="3" width="50%" align="center">
  <tr>
-  <td width="10%">1 byte</td>
-  <td width="10%">1 byte</td>
-  <td width="10%">1 byte</td>
-  <td width="10%">1 byte</td>
-  <td width="15%">2 bytes</td>
-  <td width="10%">1 byte</td>
-  <td width="25%">variable</td>
-  <td width="10%">1 byte</td>
+  <td width="10%" align="center">1 byte</td>
+  <td width="10%" align="center">1 byte</td>
+  <td width="10%" align="center">1 byte</td>
+  <td width="10%" align="center">1 byte</td>
+  <td width="15%" align="center">2 bytes</td>
+  <td width="10%" align="center">1 byte</td>
+  <td width="25%" align="center">variable</td>
+  <td width="10%" align="center">1 byte</td>
  </tr>
 </table>
 
