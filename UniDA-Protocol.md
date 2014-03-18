@@ -38,17 +38,6 @@ Format:
  </tr>
 </table>
 
-<table  bgcolor="#ffffcc" width="50%" cellspacing="5" cellpadding="3">
-
-<tr><td align="center" colspan="2">MY DAILY MENU</td></tr>
-
-<tr><td valign="top"><b>Breakfast</b></td><td>Orange juice<br>Toast<br>Black coffee</td></tr>
-
-<tr><td valign="top"><b>Lunch</b></td><td>Tuna sandwich<br>Apple</td></tr>
-
-<tr><td valign="top"><b>Dinner</b></td><td>Hamburger steak<br>Mashed potatoes<br>Green beans<br>Jello</td></tr>
-
-</table>
 
 ### Message types
 
