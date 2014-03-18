@@ -15,7 +15,7 @@ Simple Message Protocol messages have always a fixed size header (8 bytes) and o
 
 Format:
 
-<table border="1" width="100%" align="center">
+<table border="1" width="70%" align="center">
  <tr>
   <td align="center">1 byte</td>
   <td align="center">1 byte</td>
@@ -26,16 +26,7 @@ Format:
   <td align="center" colspan="2">variable</td>
   <td align="center">1 byte</td>
  </tr>
- <tr>
-  <td align="center">Init</td>
-  <td align="center">Message type</td>
-  <td align="center">Sequence number</td>
-  <td align="center">Error code</td>
-  <td align="center" colspan="2">Data size</td>
-  <td align="center">Header checksum</td>
-  <td align="center" colspan="2">PAYLOAD</td>
-  <td align="center">Payload checksum</td>
- </tr>
+ 
 </table>
 
 
