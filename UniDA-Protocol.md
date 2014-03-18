@@ -36,16 +36,6 @@ Format:
 
 <table align="center">
  <tr>
-  <td align="center"><i>1 byte</i></td>
-  <td align="center"><i>1 byte</i></td>
-  <td align="center"><i>1 byte</i></td>
-  <td align="center"><i>1 byte</i></td>
-  <td align="center" colspan="2"><i>2 bytes</i></td>
-  <td align="center"><i>1 byte</i></td>
-  <td align="center" colspan="2"><i>variable</i></td>
-  <td align="center"><i>1 byte</i></td>
- </tr>
- <tr>
   <td align="center">Init</td>
   <td align="center">Message type</td>
   <td align="center">Sequence number</td>
@@ -54,6 +44,16 @@ Format:
   <td align="center">Header checksum</td>
   <td align="center" colspan="2">Payload</td>
   <td align="center">Payload checksum</td>
+ </tr>
+ <tr>
+  <td align="center"><i>1 byte</i></td>
+  <td align="center"><i>1 byte</i></td>
+  <td align="center"><i>1 byte</i></td>
+  <td align="center"><i>1 byte</i></td>
+  <td align="center" colspan="2"><i>2 bytes</i></td>
+  <td align="center"><i>1 byte</i></td>
+  <td align="center" colspan="2"><i>variable</i></td>
+  <td align="center"><i>1 byte</i></td>
  </tr>
 </table>
 
