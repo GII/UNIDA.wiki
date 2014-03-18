@@ -8,7 +8,7 @@ Contents:
 1. [UniDA Gateway Messages:](#unida-gateway-messages)
     1. [Heartbeat](#unida-message-heartbeat)
 1. [UniDA Device Messages:](#unida-device-messages)
-    1. [Execute Command]
+    1. [Execute Command](#unida-device-message-execute-command)
 
 
 ### Simple Message Protocol
@@ -159,6 +159,9 @@ These are the types of messages handle by the UniDA Protocol:
 
 
 #### UniDA device message: Write Device State
+
+
+#### UniDA device message: Execute Command
 
 
 #### UniDA device message: Subscription, Request
