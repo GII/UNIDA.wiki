@@ -27,7 +27,7 @@ Format:
   <td align="center">1 byte</td>
  </tr>
  <tr>
-  <td align="center">Init byte (0x45)</td>
+  <td align="center">Init</td>
   <td align="center">Message type</td>
   <td align="center">Sequence number</td>
   <td align="center">Error code</td>
