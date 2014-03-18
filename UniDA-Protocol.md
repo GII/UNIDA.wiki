@@ -124,7 +124,7 @@ These are the types of messages handle by the UniDA Protocol:
 
 ### Message relationships
 
-![Protocol Messages Diagram](https://raw.github.com/wiki/GII/UNIDA/design_images/protocolMessages.png)
+[![Protocol Messages Diagram](https://raw.github.com/wiki/GII/UNIDA/design_images/protocolMessages.png)](https://raw.github.com/wiki/GII/UNIDA/design_images/protocolMessages.png)
 
 
 ### UniDA Gateway Messages
