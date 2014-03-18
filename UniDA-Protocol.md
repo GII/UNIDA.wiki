@@ -2,7 +2,7 @@ This document describes the format of the UniDA Protocol messages managed by the
 
 Contents:
 
-1. [Simple Message Protocol](#Simple-Message-Protocol)
+1. [Simple Message Protocol]
 
 
 ### Simple Message Protocol
