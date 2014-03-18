@@ -38,6 +38,16 @@ Format:
  </tr>
 </table>
 
+Fields:
+
+* Init byte: special byte that just marks the beginning of a message.
+* Message type: identifies the [type of the message](#message-types). 
+* The sequence number is used to relate messages of the request/reply kind: the reply carries the same sequence number of the request message it is answering. It
+* Error code: can be used to signal different states of error or non-normal execution.
+* Data size:
+* Header checksum:
+* Payload:
+* Payload checksum:
 
 ### Message types
 
