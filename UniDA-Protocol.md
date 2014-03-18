@@ -55,8 +55,73 @@ These are the types of messages handle by the UniDA Protocol:
 
 <table align="center">
  <tr>
-  <td align="left"></td><td align="right"></td>
   <td align="left">Generic ACK</td><td align="right">0x001</td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
+ </tr>
+ <tr>
+  <td align="left"></td><td align="right"></td>
  </tr>
 </table>
 
