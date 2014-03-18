@@ -11,8 +11,16 @@ Contents:
     1. [Heartbeat](#unida-message-heartbeat)
     1. [Gateway Status Report, Request](#unida-message-gateway-status-report-request)
     1. [Gateway Status Report, Reply](#unida-message-gateway-status-report-reply)
+    1. [Query Device States, Request](#unida-device-message-query-device-states-request)
+    1. [Query Device States, Reply](#unida-device-message-query-device-states-reply)
 1. [UniDA Device Messages:](#unida-device-messages)
+    1. [Query Device State, Request](#unida-device-message-query-device-state-request)
+    1. [Query Device State, Reply](#unida-device-message-query-device-state-reply)
+    1. [Write Device State](#unida-device-message-write-device-state)
     1. [Execute Command](#unida-device-message-execute-command)
+    1. [Device Subscription](#unida-device-message-subscription)
+    1. [Device Unsubscription](#unida-device-message-unsubscription)
+    1. [Device Notification](#unida-device-message-notification)
 
 
 ### Simple Message Protocol
@@ -170,10 +178,10 @@ These are the types of messages handle by the UniDA Protocol:
 #### UniDA device message: Execute Command
 
 
-#### UniDA device message: Subscription, Request
+#### UniDA device message: Subscription
 
 
-#### UniDA device message: Subscription, Reply
+#### UniDA device message: Unsubscription
 
 
 #### UniDA device message: Notification
