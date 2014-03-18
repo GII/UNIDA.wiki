@@ -23,7 +23,7 @@ Format:
   <td align="center">1 byte</td>
   <td align="center" colspan="2">2 bytes</td>
   <td align="center">1 byte</td>
-  <td align="center" colspan="2">variable size</td>
+  <td align="center" colspan="2">variable</td>
   <td align="center">1 byte</td>
  </tr>
  <tr>
