@@ -38,7 +38,7 @@ Format:
  </tr>
 </table>
 
-<table border="3" bordercolor="#c86260" bgcolor="#ffffcc" width="50%" cellspacing="5" cellpadding="3">
+<table  bgcolor="#ffffcc" width="50%" cellspacing="5" cellpadding="3">
 
 <tr><td align="center" colspan="2">MY DAILY MENU</td></tr>
 
