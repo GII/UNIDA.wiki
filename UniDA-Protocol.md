@@ -23,8 +23,18 @@ Format:
   <td width="11%" align="center">1 byte</td>
   <td width="15%" align="center">2 bytes</td>
   <td width="11%" align="center">1 byte</td>
-  <td width="19%" align="center">variable</td>
+  <td width="19%" align="center">variable size</td>
   <td width="11%" align="center">1 byte</td>
+ </tr>
+ <tr>
+  <td width="11%" align="center">Init byte (0x45)</td>
+  <td width="11%" align="center">Message type</td>
+  <td width="11%" align="center">Sequence number</td>
+  <td width="11%" align="center">Error code</td>
+  <td width="15%" align="center">Data size</td>
+  <td width="11%" align="center">Header checksum</td>
+  <td width="19%" align="center">PAYLOAD</td>
+  <td width="11%" align="center">Payload checksum</td>
  </tr>
 </table>
 
