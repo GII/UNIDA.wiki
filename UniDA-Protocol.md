@@ -42,15 +42,23 @@ Fields:
 
 * Init byte: special byte that just marks the beginning of a message.
 * Message type: identifies the [type of the message](#message-types). 
-* The sequence number is used to relate messages of the request/reply kind: the reply carries the same sequence number of the request message it is answering. It
+* The sequence number is used to relate messages of the request/reply kind: the reply carries the same sequence number of the request message it is answering. It s auto-incremental, and cyclic.
 * Error code: can be used to signal different states of error or non-normal execution.
-* Data size:
-* Header checksum:
-* Payload:
-* Payload checksum:
+* Data size: in number of bytes.
+* Header checksum: calculated using a XOR with all the header bytes.
+* Payload: actual content of the message, in case it s needed (some types of message don t use payload).
+* Payload checksum: calculated using a XOR with all the payload bytes.
 
 ### Message types
 
+These are the types of messages handle by the UniDA Protocol:
+
+<table align="center">
+ <tr>
+  <td align="left"></td><td align="right"></td>
+  <td align="left">Generic ACK</td><td align="right">0x001</td>
+ </tr>
+</table>
 
 
 ### Message relationships
