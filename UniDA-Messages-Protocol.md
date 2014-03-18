@@ -1,1 +1,0 @@
-This document describes the format of every message of the UniDA Protocol.
