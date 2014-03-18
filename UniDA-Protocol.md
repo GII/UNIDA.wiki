@@ -64,64 +64,58 @@ These are the types of messages handle by the UniDA Protocol:
   <td align="left">Discover Gateway Devices- Reply</td><td align="right">0x003</td>
  </tr>
  <tr>
-  <td align="left">Gateway Heartbeat</td><td align="right">0x005</td>
+  <td align="left">Gateway Heartbeat</td><td align="right">0x004</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Gateway Status Report, Request</td><td align="right">0x005</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Gateway Status Report, Reply</td><td align="right">0x006</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Query Device State, Request</td><td align="right">0x007</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Query Device State, Reply</td><td align="right">0x008</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Query Device States, Request</td><td align="right">0x009</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Query Device States, Reply</td><td align="right">0x010</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Send Command to Device</td><td align="right">0x011</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Subscribe, Request</td><td align="right">0x012</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Unsubscribe, Request</td><td align="right">0x013</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Notification</td><td align="right">0x014</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Write Device State, Request</td><td align="right">0x015</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Autonomous Behaviour: Add Rule</td><td align="right">0x017</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Autonomous Behaviour:</td><td align="right">0x018</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Autonomous Behaviour:</td><td align="right">0x019</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Autonomous Behaviour:</td><td align="right">0x020</td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Debug Init</td><td align="right"></td>
  </tr>
  <tr>
-  <td align="left"></td><td align="right"></td>
- </tr>
- <tr>
-  <td align="left"></td><td align="right"></td>
- </tr>
- <tr>
-  <td align="left"></td><td align="right"></td>
+  <td align="left">Debug Data</td><td align="right"></td>
  </tr>
 </table>
 
