@@ -15,7 +15,7 @@ Simple Message Protocol messages have always a fixed size header (8 bytes) and o
 
 Format:
 
-<table border="1" align="center">
+<table align="center">
  <tr>
   <td align="center">1 byte</td>
   <td align="center">1 byte</td>
