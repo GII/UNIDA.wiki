@@ -201,6 +201,9 @@ This message contains the full information about the gateway, its device IOs and
 
 <table border="1" cellpadding="2" cellspacing="0" align="center">
  <tr> 
+  <td align="center"><center>Gateway data</center></td>
+ </tr>
+ <tr> 
   <td width="12" align="center"><center>Header</center></td>
   <td width="21%" align="center"><center>Addresses</center></td>
   <td width="21%" align="center"><center>Gateway</center></td>
