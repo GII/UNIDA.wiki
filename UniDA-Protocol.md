@@ -17,8 +17,8 @@ Contents:
     1. [Autonomous Behaviour Query, Reply](#unida-message-autonomous-behaviour-query-reply)
 1. [UniDA Device Messages:](#unida-device-messages)
     1. [ACK](#unida-device-message-ack)
-    1. [Query Device States, Request](#unida-message-query-device-states-request)
-    1. [Query Device States, Reply](#unida-message-query-device-states-reply)
+    1. [Query Device States, Request](#unida-device-message-query-device-states-request)
+    1. [Query Device States, Reply](#unida-device-message-query-device-states-reply)
     1. [Query Device State, Request](#unida-device-message-query-device-state-request)
     1. [Query Device State, Reply](#unida-device-message-query-device-state-reply)
     1. [Write Device State](#unida-device-message-write-device-state)
@@ -154,7 +154,7 @@ All UniDA messages share the need to hold the information about the source and d
   <td width="10%" align="center"><center>Src</center></td>
   <td width="10%" align="center"><center>Dest</center></td>
   <td width="60%" align="center">Message payload</td>
-  <td width="8%" align="center"><center>Cheksum</center></td>
+  <td width="8%" align="center"><center>Checksum</center></td>
  </tr>
  <tr> 
   <td width="12%" align="center"><center><i>7 bytes</i></center></td>
@@ -183,7 +183,7 @@ This message is sent to ask an UniDA gateway for the information about the devic
  <tr> 
   <td width="35%" align="center"><center>Header</center></td>
   <td width="55%" align="center"><center>Addresses</center></td>
-  <td width="10%" align="center"><center>Cheksum</center></td>
+  <td width="10%" align="center"><center>Checksum</center></td>
  </tr>
  <tr> 
   <td width="35%" align="center"><center><i>7 bytes</i></center></td>
@@ -208,7 +208,7 @@ This message contains the full information about the gateway, its device IOs and
   <td width="21%" align="center"><center>Device IOs</center></td>
   <td width="2%" align="center"><center>N</center></td>
   <td width="21%" align="center"><center>Devices</center></td>
-  <td width="2%" align="center"><center>Cheksum</center></td>
+  <td width="2%" align="center"><center>Checksum</center></td>
  </tr>
  <tr> 
   <td width="12%" align="center"><center><i>7 bytes</i></center></td>
@@ -300,7 +300,7 @@ Every UniDA gateway must send heartbeat messages periodically, as the way to ann
  <tr> 
   <td width="35%" align="center"><center>Header</center></td>
   <td width="55%" align="center"><center>Addresses</center></td>
-  <td width="10%" align="center"><center>Cheksum</center></td>
+  <td width="10%" align="center"><center>Checksum</center></td>
  </tr>
  <tr> 
   <td width="35%" align="center"><center><i>7 bytes</i></center></td>
@@ -320,7 +320,7 @@ This message is a request to a gateway: the client asks about the status of the 
  <tr> 
   <td width="35%" align="center"><center>Header</center></td>
   <td width="55%" align="center"><center>Addresses</center></td>
-  <td width="10%" align="center"><center>Cheksum</center></td>
+  <td width="10%" align="center"><center>Checksum</center></td>
  </tr>
  <tr> 
   <td width="35%" align="center"><center><i>7 bytes</i></center></td>
@@ -343,7 +343,7 @@ This message is sent as a reply to an UniDA Gateway Status Request, and contains
   <td width="8%" align="center"><center>Gw code</center></td>
   <td width="10%" align="center"><center>N</center></td>
   <td width="42%" align="center"><center>Devices codes</center></td>
-  <td width="8%" align="center"><center>Cheksum</center></td>
+  <td width="8%" align="center"><center>Checksum</center></td>
  </tr>
  <tr> 
   <td width="12%" align="center"><center><i>7 bytes</i></center></td>
@@ -393,6 +393,36 @@ TBD.
 
 
 ### UniDA Device Messages
+
+The UniDA messages sent to an specific device have the same overall structure of the other messages, but carry also the information about the device id to which the message is intended, and an operation id also.
+
+<table border="1" cellpadding="2" cellspacing="0">
+ <tr> 
+  <td width="12%" align="center"><center>Header</center></td>
+  <td width="10%" align="center"><center>Src</center></td>
+  <td width="10%" align="center"><center>Dest</center></td>
+  <td width="8%" align="center"><center>Device Id</center></td>
+  <td width="12%" align="center"><center>Operation Id</center></td>
+  <td width="40%" align="center">Message payload</td>
+  <td width="8%" align="center"><center>Checksum</center></td>
+ </tr>
+ <tr> 
+  <td width="12%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="10%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="10%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="8%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="12%" align="center"><center><i>8 bytes</i></center></td>
+  <td width="40%" align="center"><i>Variable size</i></td>
+  <td width="8%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
+Fields:
+* The [Simple Message Protocol](#simple-message-protocol) header, already explained.
+* UniDA address for the source.
+* UniDA address for the destination.
+* UniDA message payload, of variable size (some messages don t need payload at all).
+* Simple Message Protocol checksum.
 
 
 #### UniDA device message: ACK
