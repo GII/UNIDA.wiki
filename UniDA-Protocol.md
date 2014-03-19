@@ -151,10 +151,10 @@ All UniDA messages share the need to hold the information about the source and d
 <table width="400" border="1" cellpadding="2" cellspacing="0">
  <tr> 
   <td width="12%" align="center"><center>Header</center></td>
-  <td width="10%" align="center"><center>Source</center></td>
-  <td width="10%" align="center"><center>Destination</center></td>
+  <td width="10%" align="center"><center>Src</center></td>
+  <td width="10%" align="center"><center>Dest</center></td>
   <td width="60%" align="center">Message payload</td>
-  <td width="8%" align="center"><center>Checksum</center></td>
+  <td width="8%" align="center"><center>Cheksum</center></td>
  </tr>
  <tr> 
   <td width="12%" align="center"><center><i>7 bytes</i></center></td>
