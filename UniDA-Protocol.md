@@ -172,8 +172,27 @@ Fields:
 * UniDA message payload, of variable size (some messages don t need payload at all).
 * Simple Message Protocol checksum.
 
+All gateway messages follow this format (the device messages do the same, but contain also a small additional "header").
+
 
 #### UniDA message: Discover Gateway Devices, Request
+
+This message is sent to ask an UniDA gateway for the information about the devices it handles.
+
+<table width="400" border="1" cellpadding="2" cellspacing="0">
+ <tr> 
+  <td width="35%" align="center"><center>Header</center></td>
+  <td width="55%" align="center"><center>Addresses</center></td>
+  <td width="10%" align="center"><center>Cheksum</center></td>
+ </tr>
+ <tr> 
+  <td width="35%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="55%" align="center"><center><i>12 bytes</i></center></td>
+  <td width="10%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
+This message needs no additional payload.
 
 
 #### UniDA message: Discover Gateway Devices, Reply
