@@ -244,7 +244,7 @@ The gateway chunk contains the following fields:
 
 Each device IO contains the following fields:
 
-<table border="1" cellpadding="2" cellspacing="0" align="center">
+<table width="50%" border="1" cellpadding="2" cellspacing="0" align="center">
  <tr> 
   <td colspan="3" align="center"><center>Device IO</center></td>
  </tr>
@@ -257,22 +257,6 @@ Each device IO contains the following fields:
   <td width="20%" align="center"><center><i>2 bytes</i></center></td>
   <td width="20%" align="center"><center><i>2 bytes</i></center></td>
   <td width="60%" align="center"><center><i>Variable size</i></center></td>
- </tr>
-</table>
-
-<table border="1" cellpadding="2" cellspacing="0" align="center">
- <tr> 
-  <td colspan="3" align="center"><center>Device IO</center></td>
- </tr>
- <tr> 
-  <td  align="center"><center>IO id</center></td>
-  <td  align="center"><center>N</center></td>
-  <td  align="center"><center>Manufacturer</center></td>
- </tr>
- <tr> 
-  <td  align="center"><center><i>2 bytes</i></center></td>
-  <td  align="center"><center><i>2 bytes</i></center></td>
-  <td  align="center"><center><i>Variable size</i></center></td>
  </tr>
 </table>
 
