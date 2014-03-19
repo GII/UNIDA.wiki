@@ -453,8 +453,72 @@ The ACK message is used as a response to several device operation messages. It c
 
 #### UniDA device message: Query Device States, Request
 
+This message asks for the current values of all the states of the specified device. 
+
+<table border="1" cellpadding="2" cellspacing="0">
+ <tr> 
+  <td width="25%" align="center"><center>Header</center></td>
+  <td width="20%" align="center"><center>Src</center></td>
+  <td width="20%" align="center"><center>Dest</center></td>
+  <td width="5%" align="center"><center>Device Id</center></td>
+  <td width="25%" align="center"><center>Operation Id</center></td>
+  <td width="5%" align="center"><center>Checksum</center></td>
+ </tr>
+ <tr> 
+  <td width="25%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="25%" align="center"><center><i>8 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
 
 #### UniDA device message: Query Device States, Reply
+
+This message sends the information about the current values of all the states of a device. It is always a reply to an UniDA Query Device States Request.
+
+<table border="1" cellpadding="2" cellspacing="0">
+ <tr> 
+  <td width="20%" align="center"><center>Header</center></td>
+  <td width="15%" align="center"><center>Src</center></td>
+  <td width="15%" align="center"><center>Dest</center></td>
+  <td width="5%" align="center"><center>Device Id</center></td>
+  <td width="20%" align="center"><center>Operation Id</center></td>
+  <td width="5%" align="center"><center>N</center></td>
+  <td width="15%" align="center"><center>State values</center></td>
+  <td width="5%" align="center"><center>Checksum</center></td>
+ </tr>
+ <tr> 
+  <td width="20%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="15%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="15%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>8 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="15%" align="center"><center><i>Variable size</i></center></td>
+  <td width="5%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
+For each state value:
+
+<table border="0" cellpadding="2" cellspacing="0" align="center">
+ <tr> 
+  <td colspan="3" align="center"><center>Device state value</center></td>
+ </tr>
+ <tr> 
+  <td width="30%" align="center"><center>State Id</center></td>
+  <td width="30%" align="center"><center>Value Id</center></td>
+  <td width="40%" align="center"><center>Value (raw)</center></td>
+ </tr>
+ <tr> 
+  <td width="30%" align="center"><center><i>4 bytes</i></center></td>
+  <td width="30%" align="center"><center><i>4 bytes</i></center></td>
+  <td width="40%" align="center"><center><i>Variable size</i></center></td>
+ </tr>
+</table>
 
 
 #### UniDA device message: Query Device State, Request
@@ -471,8 +535,14 @@ The ACK message is used as a response to several device operation messages. It c
 
 #### UniDA device message: Subscription
 
+TBD.
+
 
 #### UniDA device message: Unsubscription
 
+TBD.
+
 
 #### UniDA device message: Notification
+
+TBD.
