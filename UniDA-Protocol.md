@@ -418,14 +418,37 @@ The UniDA messages sent to an specific device have the same overall structure of
 </table>
 
 Fields:
-* The [Simple Message Protocol](#simple-message-protocol) header, already explained.
+* The [Simple Message Protocol](#simple-message-protocol) header.
 * UniDA address for the source.
 * UniDA address for the destination.
+* UniDA device identification.
+* Operation id, used by the UniDA library to get hold of which request messages haven t still been answered.
 * UniDA message payload, of variable size (some messages don t need payload at all).
 * Simple Message Protocol checksum.
 
 
 #### UniDA device message: ACK
+
+The ACK message is used as a response to several device operation messages. It contains the operation id that relates it to the original operation message.
+
+<table border="1" cellpadding="2" cellspacing="0">
+ <tr> 
+  <td width="25%" align="center"><center>Header</center></td>
+  <td width="20%" align="center"><center>Src</center></td>
+  <td width="20%" align="center"><center>Dest</center></td>
+  <td width="5%" align="center"><center>Device Id</center></td>
+  <td width="25%" align="center"><center>Operation Id</center></td>
+  <td width="5%" align="center"><center>Checksum</center></td>
+ </tr>
+ <tr> 
+  <td width="25%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="25%" align="center"><center><i>8 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
 
 
 #### UniDA device message: Query Device States, Request
