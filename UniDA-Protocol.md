@@ -584,8 +584,8 @@ This message informs a device to modify the specified state with the given value
   <td width="20%" align="center"><center>Header</center></td>
   <td width="15%" align="center"><center>Src</center></td>
   <td width="15%" align="center"><center>Dest</center></td>
-  <td width="5%" align="center"><center>Device Id</center></td>
-  <td width="20%" align="center"><center>Operation Id</center></td>
+  <td width="5%" align="center"><center>Dev Id</center></td>
+  <td width="20%" align="center"><center>Op Id</center></td>
   <td width="5%" align="center"><center>State Id</center></td>
   <td width="5%" align="center"><center>Value Id</center></td>
   <td width="10%" align="center"><center>Value (raw)</center></td>
@@ -614,8 +614,8 @@ With this message, a device is indicated to perform a command specified by its f
   <td width="15%" align="center"><center>Header</center></td>
   <td width="15%" align="center"><center>Src</center></td>
   <td width="15%" align="center"><center>Dest</center></td>
-  <td width="5%" align="center"><center>Device Id</center></td>
-  <td width="15%" align="center"><center>Operation Id</center></td>
+  <td width="5%" align="center"><center>Dev Id</center></td>
+  <td width="15%" align="center"><center>Op Id</center></td>
   <td width="5%" align="center"><center>Func Id</center></td>
   <td width="5%" align="center"><center>Cmd Id</center></td>
   <td width="5%" align="center"><center>N</center></td>
