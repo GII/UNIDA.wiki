@@ -179,7 +179,7 @@ All gateway messages follow this format (the device messages do the same, but co
 
 This message is sent to ask an UniDA gateway for the information about the devices it handles.
 
-<table width="400" border="1" cellpadding="2" cellspacing="0">
+<table width="300" border="1" cellpadding="2" cellspacing="0" align="center">
  <tr> 
   <td width="35%" align="center"><center>Header</center></td>
   <td width="55%" align="center"><center>Addresses</center></td>
