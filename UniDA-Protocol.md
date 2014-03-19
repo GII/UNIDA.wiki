@@ -148,7 +148,7 @@ These are the types of messages handle by the UniDA Protocol:
 
 All UniDA messages share the need to hold the information about the source and destination of the message. So it can be considered like a second header, common to any UniDA message.
 
-<table width="400" border="1" cellpadding="2" cellspacing="0">
+<table border="1" cellpadding="2" cellspacing="0">
  <tr> 
   <td width="12%" align="center"><center>Header</center></td>
   <td width="10%" align="center"><center>Src</center></td>
@@ -179,7 +179,7 @@ All gateway messages follow this format (the device messages do the same, but co
 
 This message is sent to ask an UniDA gateway for the information about the devices it handles.
 
-<table width="300" border="1" cellpadding="2" cellspacing="0" align="center">
+<table border="1" cellpadding="2" cellspacing="0" align="center">
  <tr> 
   <td width="35%" align="center"><center>Header</center></td>
   <td width="55%" align="center"><center>Addresses</center></td>
@@ -196,6 +196,27 @@ This message needs no additional payload.
 
 
 #### UniDA message: Discover Gateway Devices, Reply
+
+This message contains the full information about the gateway, its device IOs and the devices the gateway contains. Its size is variable: the gateway data and each device chunk include string fields and both the IOs and device lists have a number of elements.
+
+<table border="1" cellpadding="2" cellspacing="0" align="center">
+ <tr> 
+  <td width="12" align="center"><center>Header</center></td>
+  <td width="20%" align="center"><center>Addresses</center></td>
+  <td width="20%" align="center"><center>Gateway</center></td>
+  <td width="20%" align="center"><center>Device IOs</center></td>
+  <td width="20%" align="center"><center>Devices</center></td>
+  <td width="8%" align="center"><center>Cheksum</center></td>
+ </tr>
+ <tr> 
+  <td width="12%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>12 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>Variable size</i></center></td>
+  <td width="20%" align="center"><center><i>Variable size</i></center></td>
+  <td width="20%" align="center"><center><i>Variable size</i></center></td>
+  <td width="8%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
 
 
 #### UniDA message: Gateway Heartbeat
