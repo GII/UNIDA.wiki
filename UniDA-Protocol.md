@@ -202,19 +202,40 @@ This message contains the full information about the gateway, its device IOs and
 <table border="1" cellpadding="2" cellspacing="0" align="center">
  <tr> 
   <td width="12" align="center"><center>Header</center></td>
-  <td width="20%" align="center"><center>Addresses</center></td>
-  <td width="20%" align="center"><center>Gateway</center></td>
-  <td width="20%" align="center"><center>Device IOs</center></td>
-  <td width="20%" align="center"><center>Devices</center></td>
+  <td width="19%" align="center"><center>Addresses</center></td>
+  <td width="19%" align="center"><center>Gateway</center></td>
+  <td width="2%" align="center"><center>N</center></td>
+  <td width="19%" align="center"><center>Device IOs</center></td>
+  <td width="2%" align="center"><center>N</center></td>
+  <td width="19%" align="center"><center>Devices</center></td>
   <td width="8%" align="center"><center>Cheksum</center></td>
  </tr>
  <tr> 
   <td width="12%" align="center"><center><i>7 bytes</i></center></td>
-  <td width="20%" align="center"><center><i>12 bytes</i></center></td>
-  <td width="20%" align="center"><center><i>Variable size</i></center></td>
-  <td width="20%" align="center"><center><i>Variable size</i></center></td>
-  <td width="20%" align="center"><center><i>Variable size</i></center></td>
+  <td width="19%" align="center"><center><i>12 bytes</i></center></td>
+  <td width="19%" align="center"><center><i>Variable size</i></center></td>
+  <td width="2%" align="center"><center><i>1 byte</i></center></td>
+  <td width="19%" align="center"><center><i>Variable size</i></center></td>
+  <td width="2%" align="center"><center><i>1 byte</i></center></td>
+  <td width="19%" align="center"><center><i>Variable size</i></center></td>
   <td width="8%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
+The gateway chunk contains the following fields:
+
+<table border="1" cellpadding="2" cellspacing="0" align="center">
+ <tr> 
+  <td width="25%" align="center"><center>Class</center></td>
+  <td width="30%" align="center"><center>Model</center></td>
+  <td width="30%" align="center"><center>Manufacturer</center></td>
+  <td width="15%" align="center"><center>Op. State</center></td>
+ </tr>
+ <tr> 
+  <td width="25%" align="center"><center><i>4 bytes</i></center></td>
+  <td width="30%" align="center"><center><i>Variable size</i></center></td>
+  <td width="30%" align="center"><center><i>Variable size</i></center></td>
+  <td width="15%" align="center"><center><i>2 bytes</i></center></td>
  </tr>
 </table>
 
