@@ -246,7 +246,7 @@ Each device IO contains the following fields:
 
 <table border="1" cellpadding="2" cellspacing="0" align="center">
  <tr> 
-  <td colspan="3" align="center"><center>Device IO</center></td>
+  <td align="center"><center>Device IO</center></td>
  </tr>
  <tr> 
   <td width="20%" align="center"><center>IO id</center></td>
