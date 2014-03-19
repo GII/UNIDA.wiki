@@ -11,14 +11,14 @@ Contents:
     1. [Heartbeat](#unida-message-heartbeat)
     1. [Gateway Status Report, Request](#unida-message-gateway-status-report-request)
     1. [Gateway Status Report, Reply](#unida-message-gateway-status-report-reply)
-    1. [Query Device States, Request](#unida-message-query-device-states-request)
-    1. [Query Device States, Reply](#unida-message-query-device-states-reply)
     1. [Autonomous Behaviour Add Rule](#unida-message-autonomous-behaviour-add-rule)
     1. [Autonomous Behaviour Remove Rule](#unida-message-autonomous-behaviour-remove-rule)
     1. [Autonomous Behaviour Query, Request](#unida-message-autonomous-behaviour-query-request)
     1. [Autonomous Behaviour Query, Reply](#unida-message-autonomous-behaviour-query-reply)
 1. [UniDA Device Messages:](#unida-device-messages)
     1. [ACK](#unida-device-message-ack)
+    1. [Query Device States, Request](#unida-message-query-device-states-request)
+    1. [Query Device States, Reply](#unida-message-query-device-states-reply)
     1. [Query Device State, Request](#unida-device-message-query-device-state-request)
     1. [Query Device State, Reply](#unida-device-message-query-device-state-reply)
     1. [Write Device State](#unida-device-message-write-device-state)
@@ -372,12 +372,6 @@ For each device:
 </table>
 
 
-#### UniDA message: Query Device States, Request
-
-
-#### UniDA message: Query Device States, Reply
-
-
 #### UniDA message: Autonomous Behaviour Add Rule 
 
 TBD.
@@ -402,6 +396,12 @@ TBD.
 
 
 #### UniDA device message: ACK
+
+
+#### UniDA device message: Query Device States, Request
+
+
+#### UniDA device message: Query Device States, Reply
 
 
 #### UniDA device message: Query Device State, Request
