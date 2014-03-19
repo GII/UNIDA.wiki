@@ -224,7 +224,7 @@ This message contains the full information about the gateway, its device IOs and
 
 The gateway chunk contains the following fields:
 
-<table border="1" cellpadding="2" cellspacing="0" align="center">
+<table border="0" cellpadding="2" cellspacing="0" align="center">
  <tr> 
   <td colspan="4" align="center"><center>Gateway data</center></td>
  </tr>
@@ -244,7 +244,8 @@ The gateway chunk contains the following fields:
 
 Each device IO contains the following fields:
 
-<table width="50%" border="1" cellpadding="2" cellspacing="0" align="center">
+<center>
+<table border="0" cellpadding="2" cellspacing="0" align="center">
  <tr> 
   <td colspan="3" align="center"><center>Device IO</center></td>
  </tr>
@@ -259,11 +260,12 @@ Each device IO contains the following fields:
   <td width="60%" align="center"><center><i>Variable size</i></center></td>
  </tr>
 </table>
+</center>
 
 
 And each UniDA device contains the following fields:
 
-<table border="1" cellpadding="2" cellspacing="0" align="center">
+<table border="0" cellpadding="2" cellspacing="0" align="center">
  <tr> 
   <td colspan="8" align="center"><center>Device</center></td>
  </tr>
