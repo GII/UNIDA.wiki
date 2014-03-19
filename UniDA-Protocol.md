@@ -607,6 +607,35 @@ This message informs a device to modify the specified state with the given value
 
 #### UniDA device message: Execute Command
 
+With this message, a device is indicated to perform a command specified by its functionality id and command id. Optionally, the message can carry arguments valid for the given command.
+
+<table border="1" cellpadding="2" cellspacing="0">
+ <tr> 
+  <td width="15%" align="center"><center>Header</center></td>
+  <td width="15%" align="center"><center>Src</center></td>
+  <td width="15%" align="center"><center>Dest</center></td>
+  <td width="5%" align="center"><center>Device Id</center></td>
+  <td width="15%" align="center"><center>Operation Id</center></td>
+  <td width="5%" align="center"><center>Func Id</center></td>
+  <td width="5%" align="center"><center>Cmd Id</center></td>
+  <td width="5%" align="center"><center>N</center></td>
+  <td width="10%" align="center"><center>Params</center></td>
+  <td width="5%" align="center"><center>Checksum</center></td>
+ </tr>
+ <tr> 
+  <td width="15%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="15%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="15%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="15%" align="center"><center><i>8 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>4 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>4 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="15%" align="center"><center><i>Variable size</i></center></td>
+  <td width="5%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
 
 #### UniDA device message: Subscription
 
