@@ -523,6 +523,29 @@ For each state value:
 
 #### UniDA device message: Query Device State, Request
 
+This request message asks for the current value of the specified state (of the specified device).
+
+<table border="1" cellpadding="2" cellspacing="0">
+ <tr> 
+  <td width="20%" align="center"><center>Header</center></td>
+  <td width="15%" align="center"><center>Src</center></td>
+  <td width="15%" align="center"><center>Dest</center></td>
+  <td width="5%" align="center"><center>Device Id</center></td>
+  <td width="20%" align="center"><center>Operation Id</center></td>
+  <td width="20%" align="center"><center>State Id</center></td>
+  <td width="5%" align="center"><center>Checksum</center></td>
+ </tr>
+ <tr> 
+  <td width="20%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="15%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="15%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>8 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>4 bytes</i></center></td>
+  <td width="5%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
 
 #### UniDA device message: Query Device State, Reply
 
