@@ -149,12 +149,19 @@ These are the types of messages handle by the UniDA Protocol:
 All UniDA messages share the need to hold the information about the source and destination of the message. So it can be considered like a second header, common to any UniDA message.
 
 <table width="400" border="1" cellpadding="2" cellspacing="0">
- <tr class="blacktext"> 
-  <td width="12%" align="center"><center>7 bytes</center></td>
-  <td width="10%" align="center"><center>6 bytes </center></td>
-  <td width="10%" align="center"><center>6 bytes</center></td>
-  <td width="60%" align="center">Variable size</td>
-  <td width="8%" align="center"><center>1 byte</center></td>
+ <tr> 
+  <td width="12%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="10%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="10%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="60%" align="center"><i>Variable size</i></td>
+  <td width="8%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+ <tr> 
+  <td width="12%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="10%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="10%" align="center"><center><i>6 bytes</i></center></td>
+  <td width="60%" align="center"><i>Variable size</i></td>
+  <td width="8%" align="center"><center><i>1 byte</i></center></td>
  </tr>
 </table>
 
