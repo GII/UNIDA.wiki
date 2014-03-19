@@ -294,11 +294,82 @@ And each UniDA device contains the following fields:
 
 #### UniDA message: Gateway Heartbeat
 
+Every UniDA gateway must send heartbeat messages periodically, as the way to announce its presence. An UniDA Heartbeat Message does not contain information regarding the neither gateway, nor its rules nor its devices. That information is sent only when requested. 
+
+<table border="1" cellpadding="2" cellspacing="0" align="center">
+ <tr> 
+  <td width="35%" align="center"><center>Header</center></td>
+  <td width="55%" align="center"><center>Addresses</center></td>
+  <td width="10%" align="center"><center>Cheksum</center></td>
+ </tr>
+ <tr> 
+  <td width="35%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="55%" align="center"><center><i>12 bytes</i></center></td>
+  <td width="10%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
+This message needs no additional payload.
+
 
 #### UniDA message: Gateway Status Report, Request
 
+This message is a request to a gateway: the client asks about the status of the gateway itself and the status of its devices.
+
+<table border="1" cellpadding="2" cellspacing="0" align="center">
+ <tr> 
+  <td width="35%" align="center"><center>Header</center></td>
+  <td width="55%" align="center"><center>Addresses</center></td>
+  <td width="10%" align="center"><center>Cheksum</center></td>
+ </tr>
+ <tr> 
+  <td width="35%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="55%" align="center"><center><i>12 bytes</i></center></td>
+  <td width="10%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
+This message needs no additional payload.
+
 
 #### UniDA message: Gateway Status Report, Reply
+
+This message is sent as a reply to an UniDA Gateway Status Request, and contains the information about the current states (error code) of the gateway and each of its devices.
+
+<table border="1" cellpadding="2" cellspacing="0" align="center">
+ <tr> 
+  <td width="12%" align="center"><center>Header</center></td>
+  <td width="20%" align="center"><center>Addresses</center></td>
+  <td width="8%" align="center"><center>Gw code</center></td>
+  <td width="10%" align="center"><center>N</center></td>
+  <td width="42%" align="center"><center>Devices codes</center></td>
+  <td width="8%" align="center"><center>Cheksum</center></td>
+ </tr>
+ <tr> 
+  <td width="12%" align="center"><center><i>7 bytes</i></center></td>
+  <td width="20%" align="center"><center><i>12 bytes</i></center></td>
+  <td width="8%" align="center"><center><i>1 byte</i></center></td>
+  <td width="10%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="42%" align="center"><center><i>Variable size</i></center></td>
+  <td width="8%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
+
+For each device:
+
+<table border="0" cellpadding="2" cellspacing="0" align="center">
+ <tr> 
+  <td colspan="2" align="center"><center>Device status</center></td>
+ </tr>
+ <tr> 
+  <td width="60%" align="center"><center>Device Id</center></td>
+  <td width="40%" align="center"><center>Device code</center></td>
+ </tr>
+ <tr> 
+  <td width="60%" align="center"><center><i>2 bytes</i></center></td>
+  <td width="40%" align="center"><center><i>1 byte</i></center></td>
+ </tr>
+</table>
 
 
 #### UniDA message: Query Device States, Request
@@ -309,14 +380,22 @@ And each UniDA device contains the following fields:
 
 #### UniDA message: Autonomous Behaviour Add Rule 
 
+TBD.
+
 
 #### UniDA message: Autonomous Behaviour Remove Rule
+
+TBD.
 
 
 #### UniDA message: Autonomous Behaviour Query, Request
 
+TBD.
+
 
 #### UniDA message: Autonomous Behaviour Query, Reply
+
+TBD.
 
 
 ### UniDA Device Messages
