@@ -165,6 +165,13 @@ All UniDA messages share the need to hold the information about the source and d
  </tr>
 </table>
 
+Fields:
+* The [Simple Message Protocol](#simple-message-protocol) header, already explained.
+* UniDA address for the source.
+* UniDA address for the destination.
+* UniDA message payload, of variable size (some messages don t need payload at all).
+* Simple Message Protocol checksum.
+
 
 #### UniDA message: Discover Gateway Devices, Request
 
