@@ -1,5 +1,3 @@
-### **Contents:**
-
 
 1. <a href="https://github.com/GII/UNIDA/wiki">Home</a>
 
