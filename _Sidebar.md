@@ -1,6 +1,6 @@
-<p>
- <a style="text-align:center;font-style:bold" href="https://github.com/GII/UNIDA/wiki">Contents:</a>
-</p>
+<div style="text-align:center" markdown="1">
+ <a href="https://github.com/GII/UNIDA/wiki">Contents:</a>
+</div>
 
 1. **UniDA Framework:**
     
