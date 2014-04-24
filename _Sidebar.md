@@ -1,5 +1,5 @@
-<p style="text-align:center;font-style:bold">
- <a href="https://github.com/GII/UNIDA/wiki">Contents:</a>
+<p>
+ <a style="text-align:center;font-style:bold" href="https://github.com/GII/UNIDA/wiki">Contents:</a>
 </p>
 
 1. **UniDA Framework:**
