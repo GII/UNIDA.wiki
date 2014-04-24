@@ -4,7 +4,7 @@ The <a href="https://github.com/GII/UNIDA">UniDA Framework</a> provides an integ
 
 <b>
 <u>
-<a href="https://github.com/GII/UNIDA/wiki">Index:</a>
+Contents:
 </u>
 </b>
 
