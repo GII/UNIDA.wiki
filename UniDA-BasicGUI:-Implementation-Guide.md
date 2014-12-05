@@ -23,7 +23,10 @@ The [UNIDALibraryBasicGUI][UNIDALibraryBasicGUI] class is a JFrame that acts as 
 * DeviceStateDialog
 * DeviceWriteStateDialog
 * DeviceStateSubscriptionDialog
-* AutonomousBehaviourDialog
+* AddAutonomousBehaviourRuleDialog
+* AutonomousBehaviourChangeScenarioDialog
+* AutonomousBehaviourQueryScenariosDialog
+* ManageAutonomousBehaviourRulesDialog
 
 Every one of these dialogs are launched from [UNIDALibraryBasicGUI][UNIDALibraryBasicGUI] to act on a selected UniDA device, with the exception of AutonomousBehaviourDialog that manages the rules contained in an UniDA gateway.
 
