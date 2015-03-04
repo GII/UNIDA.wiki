@@ -1,10 +1,11 @@
+### About
 This UniDA Gateway implementation manages one “virtual” UniDA device that should represent a domotic device identified by a [DogOnt](https://github.com/GII/UNIDA/blob/master/unida_library/src/main/resources/com/unida/library/device/ontology/dogont/dogont.owl) class.
 
 The generic UniDA Device Driver used works for the kind of devices that possess an On/Off state (“http://elite.polito.it/ontologies/dogont.owl#OnOffState”): doors, windows, lights, simple binary sensors, etc.
 
 In order to represent to current state of that virtual device, a plain text file that holds the state value in 0/1 format is used.
 
-Use:
+### Use
 ```shell
 java unida_java_virtualdomotic_gateway-1.0.1.jar com.unida.gateways.virtualdomotic.VirtualDomoticSingleGenericGateway delay [ip] path_to_state_file device_class
 ```
