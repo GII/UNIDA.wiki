@@ -97,39 +97,61 @@ In order to handle messages received as response, a callback is needed. In this 
 private class OpCback implements IDeviceOperationCallback 
 {
  @Override
- public void notifyQueryDeviceStateResult(OperationTicket ticket, IDevice dev, DeviceState state) 
+ public void notifyQueryDeviceStateResult(
+         OperationTicket ticket, 
+         IDevice dev, 
+         DeviceState state) 
  {
    throw new UnsupportedOperationException("Invalid response for an UniDA Command.");
   }
  @Override
- public void notifyQueryDeviceStatesResult(OperationTicket ticket, IDevice dev, Collection<DeviceState> states) 
+ public void notifyQueryDeviceStatesResult(
+         OperationTicket ticket, 
+         IDevice dev, 
+         Collection<DeviceState> states) 
  {
    throw new UnsupportedOperationException("Invalid response for an UniDA Command.");
  }
  @Override
- public void notifyWriteDeviceStateResult(OperationTicket ticket, IDevice dev)
+ public void notifyWriteDeviceStateResult(
+         OperationTicket ticket, 
+         IDevice dev)
  {
    throw new UnsupportedOperationException("Invalid response for an UniDA Command.");
  }
  @Override
- public void notifySendCommandQueryStateResult(OperationTicket ticket, IDevice dev, ControlFunctionalityMetadata fund, ControlCommandMetadata cmd, Collection<String> params, Collection<DeviceState> states) 
+ public void notifySendCommandQueryStateResult(
+         OperationTicket ticket, 
+         IDevice dev, 
+         ControlFunctionalityMetadata fund, 
+         ControlCommandMetadata cmd, 
+         Collection<String> params, 
+         Collection<DeviceState> states) 
  {
    throw new UnsupportedOperationException("Invalid response for an UniDA Command.");
  }
  @Override
- public void notifyCommandExecution(OperationTicket ticket, IDevice dev, ControlFunctionalityMetadata func, ControlCommandMetadata cmd) 
+ public void notifyCommandExecution(
+         OperationTicket ticket, 
+         IDevice dev, 
+         ControlFunctionalityMetadata func, 
+         ControlCommandMetadata cmd) 
  {
    jTextInfoExecution.setText("yippee!");
  }
  @Override
- public void notifyOperationFailure(OperationTicket ticket, IDevice dev, OperationFailures failure, String failureDescription) 
+ public void notifyOperationFailure(
+         OperationTicket ticket, 
+         IDevice dev, 
+         OperationFailures failure, 
+         String failureDescription) 
  {
    jTextInfoExecution.setText("oh no!");
  }
 }
 ```
 
-The identifiers for the metadata used to build the messages must come from this ontology: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/devel/src/com/unida/library/device/ontology/dogont/unidado.owl).
+The identifiers for the metadata used to build the messages must come from this ontology: [DogOnt "base" ontology](https://github.com/GII/UNIDA/blob/master/unida_library/src/main/resources/com/unida/library/device/ontology/dogont/dogont.owl), [classes added for UniDA ](https://github.com/GII/UNIDA/blob/master/unida_library/src/main/resources/com/unida/library/device/ontology/dogont/unidado.owl).
 
 
 ### Managing autonomous behaviour rules
