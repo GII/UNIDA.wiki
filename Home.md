@@ -24,8 +24,10 @@ Contents:
 
     1. <a href="https://github.com/GII/UNIDA/wiki/UniDA-BasicGUI:-Implementation-Guide">UniDA BasicGUI</a>
 
-1. Gateway examples
+1. <a href="https://github.com/GII/UNIDA/wiki/Gateway-Examples">Gateway examples</a>
 
-    1. VirtualDomotic Simple Gateway using virtual domotic devices
+    1. <a href="https://github.com/GII/UNIDA/wiki/Simple-VirtualDomotic-Gateway">Simple VirtualDomotic Gateway</a>
 
-    1. Android Generic Gateway using a dummy device
+    1. <a href="https://github.com/GII/UNIDA/wiki/Android-Generic-Gateway">Android Generic Gateway</a>
+
+    1. <a href="https://github.com/GII/UNIDA/wiki/UniDA-Device-Driver-Howto">How to write an UniDA Device Driver</a>
