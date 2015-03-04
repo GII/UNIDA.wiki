@@ -23,3 +23,9 @@ Contents:
 1. <a href="https://github.com/GII/UNIDA/wiki/Application-Examples">Application examples</a>
 
     1. <a href="https://github.com/GII/UNIDA/wiki/UniDA-BasicGUI:-Implementation-Guide">UniDA BasicGUI</a>
+
+1. Gateway examples
+
+    1. VirtualDomotic Simple Gateway using virtual domotic devices
+
+    1. Android Generic Gateway using a dummy device
