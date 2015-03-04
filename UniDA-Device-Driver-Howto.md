@@ -1,4 +1,4 @@
-Write an adapter that links any Java implementation with UniDA giving access through the interface of an UniDA Device is quite simple. All that is needed is to implement the IUniDADeviceDriver, using values taken from [DogOnt ontology](https://github.com/GII/UNIDA/tree/master/unida_library/src/main/resources/com/unida/library/device/ontology/dogont) for state ids, functionality ids, command ids, or state value ids when it makes sense.
+Writing an adapter that links any device with a Java implementation with UniDA is quite simple. All that is needed is to implement the IUniDADeviceDriver, using values taken from [DogOnt ontology](https://github.com/GII/UNIDA/tree/master/unida_library/src/main/resources/com/unida/library/device/ontology/dogont) for state ids, functionality ids, command ids, or state value ids when it makes sense.
 
 As an example, the relevant implementation of a simple/dummy random number generator UniDA Device Driver is reproduced here:
 
