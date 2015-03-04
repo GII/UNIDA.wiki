@@ -1,6 +1,8 @@
+### About
+
 An UniDA Gateway implementation is offered for Android, that reads the gateway configuration from a given XML file and loads one or more UniDA Device Driver implementations in runtime.
 
-Use:
+### Use
 
 This Android app works only under Android 4 or higher.
 
@@ -20,11 +22,9 @@ For the UniDA DomoticMobileGateway, the GPS coordinates of the point used as ref
 * /UniDA_Gateway/DomoticMobileGateway.txt
 
 Example:
-``
--9.2226387
-43.4832217
-5
-``
+> -9.2226387
+> 43.4832217
+> 5
 
 Here is a complete example of UniDAGatewayConfig.xml:
 ```xml
